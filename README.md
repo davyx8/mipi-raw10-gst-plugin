@@ -68,7 +68,7 @@ gst-launch-1.0 videotestsrc pattern=ball ! video/x-raw,format=GRAY16_LE,width=19
 
 Remove `raw10unpack` to see the broken picture.
 
-With a camera (not tested on real hardware yet):
+With a camera :
 
 ```
 gst-launch-1.0 v4l2src device=/dev/video0 ! video/x-raw,format=GRAY16_LE,width=1920,height=1080 ! \
