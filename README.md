@@ -5,6 +5,11 @@ A CUDA kernel and GStreamer plugin that unpack 10-bit packed gray video (MIPI RA
 
 It is made for cameras whose driver says `GRAY16_LE` but really sends packed 10-bit data.
 
+![Left: packed data shown as 16-bit gray. Right: the same frame after raw10unpack](docs/before-after.png)
+
+Left: the packed bytes shown as 16-bit gray. Right: the same frame after `raw10unpack`. The camera is simulated with
+`raw10pack`.
+
 ## Is this your problem?
 
 | What you see | What the data is | Use this? |
@@ -112,3 +117,8 @@ Median time for one 1920x1080 frame:
 
 The plugin picks the right memory path for the machine by itself. Frames that do not arrive in its own pinned memory
 are first copied there by the CPU.
+
+## Credits
+
+The example frame is from [Big Buck Bunny](https://peach.blender.org), (c) 2008 Blender Foundation,
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). It was scaled down and converted to gray.
